@@ -1,3 +1,17 @@
+## [1.52.0](https://github.com/wmfs/json-to-vuelidate/compare/v1.51.0...v1.52.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#362](https://github.com/wmfs/json-to-vuelidate/issues/362)) ([74d7f54](https://github.com/wmfs/json-to-vuelidate/commit/74d7f5486a010cc310a30ff984b45fa299a6f21f))
+* **deps-dev:** update dependency semantic-release to v26 ([#363](https://github.com/wmfs/json-to-vuelidate/issues/363)) ([1f57dfa](https://github.com/wmfs/json-to-vuelidate/commit/1f57dfa3b0804ccfeceaefaa4d6b17d680046a70))
+* **deps-dev:** update devdependencies (non-major) ([#364](https://github.com/wmfs/json-to-vuelidate/issues/364)) ([c931dd0](https://github.com/wmfs/json-to-vuelidate/commit/c931dd0d5320ce42ae60827a911faadca2b45211))
+* **deps:** update dependencies (non-major) ([#366](https://github.com/wmfs/json-to-vuelidate/issues/366)) ([735a1dd](https://github.com/wmfs/json-to-vuelidate/commit/735a1ddb1d4629b7b17c0c42fd185a83e98d6d94))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([6c3e459](https://github.com/wmfs/json-to-vuelidate/commit/6c3e45921b4f96fafb442225ef72bd8e66ab0ef9))
+* use wmfs/tymly-ci@1 [sc-34622] ([#360](https://github.com/wmfs/json-to-vuelidate/issues/360)) ([262e124](https://github.com/wmfs/json-to-vuelidate/commit/262e124d44daaa3faa82e2c690a4e8124e108abc))
+
 ## [1.51.0](https://github.com/wmfs/json-to-vuelidate/compare/v1.50.0...v1.51.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
