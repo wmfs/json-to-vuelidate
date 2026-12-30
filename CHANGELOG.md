@@ -1,3 +1,10 @@
+## [1.53.0](https://github.com/wmfs/json-to-vuelidate/compare/v1.52.0...v1.53.0) (2026-12-30)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#367](https://github.com/wmfs/json-to-vuelidate/issues/367)) ([3468c00](https://github.com/wmfs/json-to-vuelidate/commit/3468c000f49827c85b5762b6a59db60bf1aa6648))
+* **deps:** update dependency vue to v3.5.48 ([#368](https://github.com/wmfs/json-to-vuelidate/issues/368)) ([6bf69ee](https://github.com/wmfs/json-to-vuelidate/commit/6bf69eecc4424fe6bb80a887a2535fd95a9105b2))
+
 ## [1.52.0](https://github.com/wmfs/json-to-vuelidate/compare/v1.51.0...v1.52.0) (2026-12-21)
 
 ### Build system dependencies :hammer:
